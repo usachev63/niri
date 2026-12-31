@@ -330,8 +330,6 @@ jobs:
         continue-on-error: true
 
   publish-wiki:
-
-  publish-wiki:
     if: github.event_name == 'push' && github.ref == 'refs/heads/wiki-preview'
     permissions:
       contents: write
