@@ -330,7 +330,7 @@ jobs:
         continue-on-error: true
 
   publish-wiki:
-    if: github.event_name == 'push' && github.ref == 'refs/heads/wiki-preview'
+    if: github.event_name == 'push' && github.ref == 'refs/heads/afdsfasdfs'
     permissions:
       contents: write
     runs-on: ubuntu-24.04
